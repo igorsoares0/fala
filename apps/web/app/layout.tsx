@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono } from "next/font/google";
 import localFont from "next/font/local";
+import { siteUrl } from "@/lib/pseo/seo";
 import "./globals.css";
 
 // Caption faces (preview + burn-in), also the UI's sans. The export renderer loads these
@@ -34,6 +35,7 @@ const dmSerif = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
   title: { default: "Supertitle", template: "%s · Supertitle" },
   description: "Captioned short videos in minutes. Upload, review the text, pick a style, export.",
 };

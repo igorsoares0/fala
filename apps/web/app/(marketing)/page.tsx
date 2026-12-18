@@ -6,6 +6,7 @@ import { CaptionDemo } from "./caption-demo";
 export const metadata: Metadata = {
   title: { absolute: "Supertitle — captions for short videos, in minutes" },
   description: "Upload a video, review the text, pick a style, export an MP4 with burned-in captions. No timeline to learn.",
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Supertitle — captions for short videos, in minutes",
     description: "Upload, review the text, pick a style, export. Word-by-word captions that land on time.",
